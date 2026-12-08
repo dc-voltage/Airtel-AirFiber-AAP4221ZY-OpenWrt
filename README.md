@@ -1,5 +1,10 @@
 # 🚀 Airtel AirFiber AAP4221ZY (Zyxel EX4221-B0) — Pure OpenWrt AX3000 Guide
 
+> [!CAUTION]
+> **IMPORTANT DISCLAIMER**
+> 
+> This repository and its linked content are strictly for educational and research purposes. We do not support, promote, or encourage any illegal activities or Terms of Service violations. Modifying your ODU/IDU devices or firmware carries inherent risks, including voiding your warranty or permanently bricking your device. Proceed entirely at your own risk. The devices used for this research were obtained from the second-hand/scrap market and are not associated with any active official ISP subscription. We strongly discourage anyone from retaining or modifying equipment that is still under an active service agreement.
+
 [![Hardware](https://img.shields.io/badge/SoC-MediaTek%20MT7981B%20(Filogic%20820)-blue.svg)](#hardware-architecture)
 [![Architecture](https://img.shields.io/badge/Arch-ARM64%20Cortex--A53%20Dual--Core-orange.svg)](#hardware-architecture)
 [![OpenWrt](https://img.shields.io/badge/OpenWrt-SNAPSHOT%20(Linux%206.18)-green.svg)](#openwrt-superpowers)
